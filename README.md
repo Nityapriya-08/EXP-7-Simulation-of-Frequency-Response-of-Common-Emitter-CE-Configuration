@@ -12,6 +12,7 @@ Procedure
 6.	Click on the Run option → Advanced → select AC Analysis → enter the required amplitude, time delay and step-time values. 
 7.	Click on the Run option → open the Simulation Window → place the probe to obtain the output graph. 
 Circuit Diagram
+<img width="1017" height="220" alt="Screenshot 2026-12-12 135102" src="https://github.com/user-attachments/assets/2d9138cc-385e-4827-bfbe-ab34e9b681cf" />
 
 
 
@@ -20,8 +21,6 @@ Circuit Diagram
 The circuit is designed in LTspice as shown in the record.
 Observation / Output
 
-
-
-The frequency-response graph is obtained from the LTspice simulation window by placing the probe at the required output node.
+<img width="1023" height="257" alt="Screenshot 2026-12-12 135118" src="https://github.com/user-attachments/assets/1292dd43-c128-4f29-a14c-9090b6d633d4" />
 Result
 Thus, the frequency response of the Common Emitter configuration circuit using LTspice is simulated and verified. 
